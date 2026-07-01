@@ -1,0 +1,7 @@
+# The face-embedding model binary is NOT committed (large, licensing).
+# Download MobileFaceNet.tflite (512-D) and place it here as:
+#   ml/face-recognition/src/main/assets/mobile_facenet.tflite
+# Public source (Apache-2.0): https://github.com/sirius-ai/MobileFaceNet_TF
+# Prebuilt tflite mirrors: https://github.com/NaumanHSA/Android-Face-Recognition-MTCNN-FaceNet
+*.tflite
+*.lite
